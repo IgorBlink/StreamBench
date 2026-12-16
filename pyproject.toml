@@ -9,7 +9,7 @@ description = "Measure secret exposure and unnecessary masking on synthetic stre
 readme = "PACKAGE.md"
 requires-python = ">=3.11"
 dependencies = ["numpy>=1.24", "Pillow>=10"]
-classifiers = ["Private :: Do Not Upload"]
+classifiers = ["Programming Language :: Python :: 3 :: Only"]
 
 [project.urls]
 Homepage = "https://github.com/IgorBlink/StreamBench"

@@ -1,6 +1,6 @@
 # Setup and first evaluation
 
-The [Python package](https://github.com/IgorBlink/StreamBench/releases/tag/v0.1.0) includes the evaluation commands and baselines. The source checkout also includes tests and an optional video generator. There is no public PyPI release.
+The [Python package](https://github.com/IgorBlink/StreamBench/releases/tag/v0.1.0) includes the evaluation commands and baselines. The source checkout also includes tests and an optional video generator.
 
 See the [560-session guide](public.md) for a single adapter across all three tracks.
 
