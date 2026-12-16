@@ -1,0 +1,9 @@
+system,score,source,split,clips,appearances,mode
+Blink,99.6,Blink team,,,,
+GLiNER2 + OCR,35.42860356126775,StreamBench evaluation,Classic + Street held out,51,1271,Offline
+NVIDIA GLiNER-PII + OCR,35.21386966461031,StreamBench evaluation,Classic + Street held out,51,1271,Offline
+OpenAI Privacy Filter + OCR,31.337168361423014,StreamBench evaluation,Classic + Street held out,51,1271,Offline
+OCR rules,25.91133604324993,StreamBench evaluation,Classic + Street held out,51,1271,Offline
+Microsoft Presidio + OCR,16.089492279671905,StreamBench evaluation,Classic + Street held out,51,1271,Offline
+Video Redactor,15.568845519897945,StreamBench evaluation,Classic + Street held out,51,1271,Offline
+OBS YTSucks + OCR,11.974329181118668,StreamBench evaluation,Classic + Street held out,51,1271,Offline

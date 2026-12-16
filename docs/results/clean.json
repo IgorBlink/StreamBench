@@ -1,0 +1,32 @@
+{
+  "inputs_sha256": "71d8a115189b466d82c9b3b2f79b45ceb7e32b476f337706142dba4e75265a35",
+  "scorer_sha256": "a6bade83ddf79afac5ef09da57c3aff6ec200f23c43ab80c90d0cf212c8dab07",
+  "models": [
+    {
+      "build": "Installed 0.1.0",
+      "report_sha256": "fd004960383eabf878cd22ea8621a6f1c6fd796f7f647baf5df931a51ef6dd1c",
+      "half_hidden": 248119,
+      "interrupted": 11855,
+      "frames": 18000,
+      "word_frames": 3403550
+    },
+    {
+      "build": "Guard 10.3",
+      "report_sha256": "2fc499ef7905caa6bea805e1c5d762d7c88b95e112fc00a396b069a7030305bc",
+      "half_hidden": 18265,
+      "interrupted": 6720,
+      "frames": 18000,
+      "word_frames": 3403550
+    }
+  ],
+  "paired": {
+    "word_frames": 3403550,
+    "restored": 234680,
+    "newly_hidden": 4826,
+    "still_hidden": 13439,
+    "frames": 18000,
+    "cleared_frames": 6022,
+    "new_interrupted_frames": 887,
+    "still_interrupted_frames": 5833
+  }
+}

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streambench-privacy"
+dynamic = ["version"]
+description = "Measure secret exposure and unnecessary masking on synthetic streams"
+readme = "PACKAGE.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24", "Pillow>=10"]
+classifiers = ["Private :: Do Not Upload"]
+
+[project.urls]
+Homepage = "https://github.com/IgorBlink/StreamBench"
+Dataset = "https://huggingface.co/datasets/Igorblinkk/StreamBench"
+Documentation = "https://github.com/IgorBlink/StreamBench/blob/main/docs/public.md"
+Baselines = "https://github.com/IgorBlink/StreamBench/blob/main/docs/baselines.md"
+Issues = "https://github.com/IgorBlink/StreamBench/issues"
+
+[project.optional-dependencies]
+video = ["opencv-python>=4.8"]
+hub = ["huggingface-hub>=1.0,<2"]
+full = ["opencv-python>=4.8", "huggingface-hub>=1.0,<2"]
+
+[project.scripts]
+streambench = "streambench.cli:main"
+
+[tool.setuptools]
+packages = ["streambench", "streambench.baselines", "classic", "clean"]
+py-modules = ["interruptions", "paired_loss", "persistence"]
+
+[tool.setuptools.package-data]
+streambench = ["public.tsv"]
+"streambench.baselines" = ["*.json"]
+
+[tool.setuptools.dynamic]
+version = {attr = "streambench.__version__"}

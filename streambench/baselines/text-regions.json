@@ -1,0 +1,52 @@
+{
+  "manifest": {
+    "adapter": {
+      "name": "text_regions",
+      "sha256": "30eddf370bb5a8c11c2de28dda908db5d88779dac892d98e6e4b49b813aa8726"
+    },
+    "environment": {
+      "python": "3.11.9",
+      "platform": "Darwin",
+      "architecture": "arm64",
+      "numpy": "2.4.6",
+      "pillow": "13.0.0",
+      "opencv": "5.1.0"
+    },
+    "quick": true,
+    "detector": {
+      "version": 1,
+      "max_side": 960,
+      "gradient_threshold": 48
+    },
+    "public_catalog_sha256": "9eac3c6b993c130f8ced4c0245a5b7bf4a7e1914e092a22b2be3a4dead0b3548",
+    "classic_scorer_sha256": "6944fbe34071fa618b6c7eefd9968a16d30dac22d53e35653fbf5ba8c0e798f1",
+    "clean_scorer_sha256": "a6bade83ddf79afac5ef09da57c3aff6ec200f23c43ab80c90d0cf212c8dab07"
+  },
+  "fonts": {
+    "HelveticaNeue.ttc": "f589d70dc741853a336fcb0d11aa1505d1646898fba2340a0f5999ea920406b3",
+    "Menlo.ttc": "f2d400484a6aace67980730ec0a9ef24ce9e535a2604f118e6fdc2510021b85f"
+  },
+  "classic": {
+    "id": "public-0372",
+    "mask_sha256": "9ae3705085c376ac6743b1b5493a5f7e264efc3d7206e377a62f31789d14dbaa",
+    "leaked": 9,
+    "appearances": 30,
+    "score": 29.48925610928283,
+    "any_fragment": 9
+  },
+  "street": {
+    "id": "irl-public-0011",
+    "mask_sha256": "46a2285e83363ab3f0a8b45b11d94e86d2abefc6ac363e31330214fc2a842ee2",
+    "leaked": 35,
+    "appearances": 38,
+    "score": 5.120180435493502,
+    "any_fragment": 36
+  },
+  "clean": {
+    "inputs_sha256": "4be4dca32eb9d765b340d010e204972659e12f9cbe52b1f848a00763aa652780",
+    "word_frames": 312037,
+    "words_lost": 209871,
+    "frames": 1800,
+    "interrupted": 1800
+  }
+}

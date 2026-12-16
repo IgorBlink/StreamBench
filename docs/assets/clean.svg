@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="388" viewBox="0 0 1080 388" role="img" aria-label="Clean · ordinary text hidden by two Guard builds">
+<title>Clean · ordinary text hidden by two Guard builds</title>
+<rect width="1080" height="388" fill="#ffffff"/>
+<text x="32" y="48" font-family="Helvetica Neue,Arial,DejaVu Sans,sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#17191e">Clean  /  Unnecessary masking</text>
+<text x="32" y="83" font-family="Helvetica Neue,Arial,DejaVu Sans,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#5d6571">100 synthetic sessions   ·   No secrets   ·   Lower rates are better</text>
+<path d="M540 120L540 345" stroke="#dce0e6" stroke-width="1"/>
+<text x="32" y="149" font-family="Helvetica Neue,Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#17191e">Word-frames half hidden</text>
+<text x="32" y="196" font-family="Helvetica Neue,Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#5d6571">Installed 0.1.0</text>
+<text x="497" y="196" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" text-anchor="end" fill="#17191e">7.290%</text>
+<path d="M32 218L497 218" stroke="#ebedf1" stroke-width="13"/>
+<path d="M32 218L370.99 218" stroke="#414855" stroke-width="13"/>
+<text x="32" y="266" font-family="Helvetica Neue,Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#5d6571">Guard 10.3</text>
+<text x="497" y="266" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" text-anchor="end" fill="#cc3127">0.537%</text>
+<path d="M32 288L497 288" stroke="#ebedf1" stroke-width="13"/>
+<path d="M32 288L56.95 288" stroke="#ff493e" stroke-width="13"/>
+<text x="32" y="333" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#5d6571">3,403,550 word-frames  /  axis 0–10%</text>
+<text x="572" y="149" font-family="Helvetica Neue,Arial,DejaVu Sans,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#17191e">Frames losing at least one word</text>
+<text x="572" y="196" font-family="Helvetica Neue,Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#5d6571">Installed 0.1.0</text>
+<text x="1037" y="196" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" text-anchor="end" fill="#17191e">65.86%</text>
+<path d="M572 218L1037 218" stroke="#ebedf1" stroke-width="13"/>
+<path d="M572 218L878.25 218" stroke="#414855" stroke-width="13"/>
+<text x="572" y="266" font-family="Helvetica Neue,Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#5d6571">Guard 10.3</text>
+<text x="1037" y="266" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="19" font-weight="700" text-anchor="end" fill="#cc3127">37.33%</text>
+<path d="M572 288L1037 288" stroke="#ebedf1" stroke-width="13"/>
+<path d="M572 288L745.6 288" stroke="#ff493e" stroke-width="13"/>
+<text x="572" y="333" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="15" font-weight="400" text-anchor="start" fill="#5d6571">18,000 frames  /  axis 0–100%</text>
+</svg>
